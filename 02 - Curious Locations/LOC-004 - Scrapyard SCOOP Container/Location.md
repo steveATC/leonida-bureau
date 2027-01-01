@@ -32,3 +32,7 @@ LOC-001 also carries the orange SCOOP livery, but contains a shelf display and r
 If passing this location again, verify the map pin and note whether the obstruction and the contents persist after a reload. Photograph side markings on future SCOOP finds for comparison. No need to make a special trip.
 
 Level 0 / Independent discovery; no external research.
+
+## Related marking comparison
+
+CON-001: PHO-0106 at Avery Allen Private Airfield (LOC-009) shows PCNU 623405 [7] and 33G1, matching PHO-0066. The repeated code is a documented visual match, not evidence of movement or common ownership; model/texture reuse remains plausible.

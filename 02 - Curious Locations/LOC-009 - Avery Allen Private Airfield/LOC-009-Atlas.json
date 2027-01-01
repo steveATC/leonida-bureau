@@ -1,0 +1,34 @@
+{
+  "format": "leonida-atlas",
+  "version": 2,
+  "exportedAt": "2027-01-01T16:58:58Z",
+  "markers": [
+    {
+      "id": "custom:lbup-loc-009",
+      "title": "LOC-009 | Avery Allen Private Airfield",
+      "category": "personal",
+      "icon": "flag",
+      "position": {
+        "x": -4400,
+        "y": 5580
+      },
+      "description": "Provisional building landmark proxy from local Atlas dataset (L4798, Avery Allen & Co. Aviation Services, Kelly County: -4398.39, 5579.57), rounded to grid; matches building signage in PHO-0095. PHO-0096 shows runway and interchange at 01:14. Exact encounter and container coordinates remain unverified.",
+      "createdAt": "2027-01-01T16:58:58Z",
+      "updatedAt": "2027-01-01T16:58:58Z"
+    }
+  ],
+  "notes": [
+    {
+      "placeId": "custom:lbup-loc-009",
+      "text": "FIR-009: suspected illicit arms negotiation with Final Chapter, aircraft wreck and SCOOP container. Location proxy, not verified exact encounter position. PCNU 623405 [7] / 33G1 marking match with LOC-004 (CON-001).",
+      "updatedAt": "2027-01-01T16:58:58Z"
+    }
+  ],
+  "favorites": [],
+  "collections": [],
+  "preferences": {
+    "reducedMotion": false,
+    "showLabels": true,
+    "clusterMarkers": true
+  }
+}
