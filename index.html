@@ -110,6 +110,7 @@ function loadDiscussion(button){
  const panel=button.closest('.discussion'),mount=panel.querySelector('.discussion-mount')
  if(!hostedBureau||!communityConfig.repoId||!communityConfig.categoryId||mount.dataset.loading)return
  mount.dataset.loading='1';mount.className='discussion-mount giscus';button.disabled=true;button.textContent='Loading comments...'
+ try{sessionStorage.setItem('lbup-return-discussion',panel.dataset.discussionRoute)}catch(e){}
  const script=document.createElement('script')
  script.src='https://giscus.app/client.js';script.async=true;script.crossOrigin='anonymous'
  const params={repo:communityConfig.repo,'repo-id':communityConfig.repoId,category:communityConfig.category,'category-id':communityConfig.categoryId,mapping:'specific',term:panel.dataset.discussionTerm,strict:'1','reactions-enabled':'1','emit-metadata':'0','input-position':'top',theme:'dark_dimmed',lang:'en',loading:'lazy'}
@@ -385,5 +386,13 @@ main.innerHTML=s;setupMap(r);document.title=(r?.title||a?.[1]||'Documents')+' ·
 window.onhashchange=()=>{q.value='';render()};q.oninput=render
 document.addEventListener('click',e=>{let a=e.target.closest('a');if(a&&q.value&&a.hash===location.hash){q.value='';render()}})
 document.addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus()}if(e.key==='Escape'){q.value='';q.blur();render()}})
+if(hostedBureau&&new URLSearchParams(location.search).has('giscus')&&(!location.hash||location.hash==='#home')){
+ try{
+  const route=sessionStorage.getItem('lbup-return-discussion')
+  if(route&&/^(guestbook|(?:INV|LOC)-\d+|notebook\/[A-Z]+-\d+\/\d+)$/.test(route)){
+   history.replaceState(history.state,'',location.pathname+location.search+'#'+route)
+  }
+ }catch(e){}
+}
 render()
 </script></body></html>
