@@ -1,0 +1,34 @@
+{
+  "format": "leonida-atlas",
+  "version": 2,
+  "exportedAt": "2026-12-31T23:37:20Z",
+  "markers": [
+    {
+      "id": "custom:lbup-loc-004",
+      "title": "LOC-004 | Scrapyard SCOOP container",
+      "category": "personal",
+      "icon": "flag",
+      "position": {
+        "x": -2450,
+        "y": 5900
+      },
+      "description": "Provisional Atlas-grid estimate from PHO-0070: highway bend, stream crossing, interchange to the west and pond to the east align approximately with the Lummox County border corridor. Fine local streets are absent in the offline map; player position is a proxy. Verify in Atlas before treating as exact.",
+      "createdAt": "2026-12-31T23:37:20Z",
+      "updatedAt": "2026-12-31T23:37:20Z"
+    }
+  ],
+  "notes": [
+    {
+      "placeId": "custom:lbup-loc-004",
+      "text": "Steve reports $2,200 in Crystal and winch-assisted access. Approximate position. See LOC-004 / PHO-0070.",
+      "updatedAt": "2026-12-31T23:37:20Z"
+    }
+  ],
+  "favorites": [],
+  "collections": [],
+  "preferences": {
+    "reducedMotion": false,
+    "showLabels": true,
+    "clusterMarkers": true
+  }
+}

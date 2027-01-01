@@ -1,0 +1,34 @@
+{
+  "format": "leonida-atlas",
+  "version": 2,
+  "exportedAt": "2027-01-01T00:03:07Z",
+  "markers": [
+    {
+      "id": "custom:lbup-loc-006",
+      "title": "LOC-006 | Mount Kalaga Vantage Point campsite",
+      "category": "personal",
+      "icon": "flag",
+      "position": {
+        "x": -2500,
+        "y": 6634
+      },
+      "description": "Provisional Atlas-grid estimate from PHO-0085. Matched Dawson Dam, the reservoir south of its bridge, the adjoining road junction and downstream river bends on the offline Atlas. Local roads differ between maps; player icon is a proxy. Verify in-game before treating the pin as exact.",
+      "createdAt": "2027-01-01T00:03:07Z",
+      "updatedAt": "2027-01-01T00:03:07Z"
+    }
+  ],
+  "notes": [
+    {
+      "placeId": "custom:lbup-loc-006",
+      "text": "Woodland meetup clearing, communal Camp Log Book and Kalisha Deck Hedz card. Apparent adult gathering site. See LOC-006 / FIR-006. Position and name provisional.",
+      "updatedAt": "2027-01-01T00:03:07Z"
+    }
+  ],
+  "favorites": [],
+  "collections": [],
+  "preferences": {
+    "reducedMotion": false,
+    "showLabels": true,
+    "clusterMarkers": true
+  }
+}

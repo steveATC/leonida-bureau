@@ -1,0 +1,34 @@
+{
+  "format": "leonida-atlas",
+  "version": 2,
+  "exportedAt": "2027-01-01T00:20:03Z",
+  "markers": [
+    {
+      "id": "custom:lbup-loc-007",
+      "title": "LOC-007 | Burned Watchtower",
+      "category": "personal",
+      "icon": "flag",
+      "position": {
+        "x": -3800,
+        "y": 7860
+      },
+      "description": "Provisional Atlas-grid estimate from PHO-0088, matching the conspicuous northern road loop, junctions and adjoining narrow runway-like strip on the offline Atlas. Secondary roads and buildings are not fully represented. Player icon, not cursor, used as location proxy. Verify in-game before treating the pin as exact.",
+      "createdAt": "2027-01-01T00:17:35Z",
+      "updatedAt": "2027-01-01T00:17:35Z"
+    }
+  ],
+  "notes": [
+    {
+      "placeId": "custom:lbup-loc-007",
+      "text": "Ruined observation tower; Steve confirms small FM radio played ordinary music and no logbook was found. Site departed. Optional comparison for LOC-005 / INV-004; station name and fire history unverified. Position provisional.",
+      "updatedAt": "2027-01-01T00:20:03Z"
+    }
+  ],
+  "favorites": [],
+  "collections": [],
+  "preferences": {
+    "reducedMotion": false,
+    "showLabels": true,
+    "clusterMarkers": true
+  }
+}

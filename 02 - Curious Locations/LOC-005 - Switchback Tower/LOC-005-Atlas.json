@@ -1,0 +1,34 @@
+{
+  "format": "leonida-atlas",
+  "version": 2,
+  "exportedAt": "2026-12-31T23:50:29Z",
+  "markers": [
+    {
+      "id": "custom:lbup-loc-005",
+      "title": "LOC-005 | Switchback Tower",
+      "category": "personal",
+      "icon": "flag",
+      "position": {
+        "x": -2560,
+        "y": 6320
+      },
+      "description": "Provisional Atlas-grid estimate from PHO-0077. Matched the distinctive pond west of the highway bend, two small water bodies west of the player, and the stream crossings in the offline map near Dawson Dam. Local access road not fully represented; player icon is a proxy. Verify in-game before treating the pin as exact.",
+      "createdAt": "2026-12-31T23:50:29Z",
+      "updatedAt": "2026-12-31T23:50:29Z"
+    }
+  ],
+  "notes": [
+    {
+      "placeId": "custom:lbup-loc-005",
+      "text": "Switchback Tower / Lummox County Firewatch. Logbook June 7–16, pages 480395–480400. See INV-004: The Gliding Man. Position provisional.",
+      "updatedAt": "2026-12-31T23:50:29Z"
+    }
+  ],
+  "favorites": [],
+  "collections": [],
+  "preferences": {
+    "reducedMotion": false,
+    "showLabels": true,
+    "clusterMarkers": true
+  }
+}
