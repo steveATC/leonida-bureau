@@ -52,3 +52,8 @@ Original submitted photos, video and report are copied unchanged, with SHA-256 a
 
 
 **Public edition:** The embedded video is a 640 x 360 re-encoded viewing copy with audio retained. The Bureau preserves the full-resolution source and its hash locally.
+
+
+## 2027-01-02 / Follow-up and garage comparison
+
+Steve tried 3032 at the four-digit Moreau keypad; it did not work. No subtitles or captions were available for VID-0003. Dialogue transcription remains pending. Steve will continue independent exploration and defer external lookup unless future progress stalls. LOC-011 is a separate garage with a reportedly five-digit keypad and a visible Stallion; see CON-002 for the feature comparison. No association between properties or occupants established.
